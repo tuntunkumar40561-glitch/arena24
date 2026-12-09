@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
   <meta name="theme-color" content="#090b14">
-  <meta name="description" content="Arena24 — 30+ free solo arcade games">
-  <title>Arena24 — Solo Arcade</title>
+  <meta name="description" content="Arena24.info — 34 free solo arcade games">
+  <title>Arena24.info — Solo Arcade</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
@@ -14,67 +14,35 @@
 <body>
   <div class="noise"></div>
   <header class="topbar">
-    <a class="brand" href="index.html" aria-label="Arena24 home">
+    <a class="brand" href="index.html" aria-label="Arena24.info home">
       <span class="brand-box">A24</span>
-      <span class="brand-name">ARENA<span>24</span></span>
+      <span class="brand-name">ARENA24<span>.INFO</span></span>
     </a>
     <nav class="nav" aria-label="Main navigation">
       <a class="active" href="#games">Games</a>
       <a href="#categories">Categories</a>
     </nav>
-    <div class="header-actions">
-      <button class="language" id="languageToggle" aria-label="Switch language">EN</button>
-    </div>
+    <div class="header-actions"><button class="language" id="languageToggle" aria-label="Switch language">EN</button></div>
   </header>
-
   <main>
     <section class="hero">
       <div class="hero-copy">
         <div class="eyebrow"><span class="pulse"></span> SOLO ARCADE</div>
         <h1>ENTER THE<br><em>ARENA.</em></h1>
         <p>Instant solo games. Beat your best score.<br>One more round, always.</p>
-        <div class="hero-actions">
-          <button class="primary-button" id="quickPlay">PLAY SOLO <span>↗</span></button>
-          <button class="secondary-button" id="surprisePlay">SURPRISE ME</button>
-        </div>
+        <div class="hero-actions"><button class="primary-button" id="quickPlay">PLAY SOLO <span>↗</span></button><button class="secondary-button" id="surprisePlay">SURPRISE ME</button></div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="orbit orbit-a"></div>
-        <div class="orbit orbit-b"></div>
-        <div class="featured-card">
-          <div class="featured-top"><span>FEATURED</span><span>01</span></div>
-          <div class="featured-icon">↗</div>
-          <div class="featured-name"><span>NEON</span><strong>RUSH</strong></div>
-        </div>
-      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="featured-card"><div class="featured-top"><span>FEATURED</span><span>01</span></div><div class="featured-icon">↗</div><div class="featured-name"><span>NEON</span><strong>RUSH</strong></div></div></div>
     </section>
-
     <section class="categories" id="categories" aria-label="Game categories">
-      <button class="category active" data-category="All"><span>✦</span> All Games</button>
-      <button class="category" data-category="Action"><span>⚡</span> Action</button>
-      <button class="category" data-category="Racing"><span>◉</span> Racing</button>
-      <button class="category" data-category="Party"><span>●</span> Party</button>
-      <button class="category" data-category="Board"><span>◆</span> Board</button>
-      <button class="category" data-category="Trivia"><span>?</span> Trivia</button>
+      <button class="category active" data-category="All"><span>✦</span> All Games</button><button class="category" data-category="Action"><span>⚡</span> Action</button><button class="category" data-category="Racing"><span>◉</span> Racing</button><button class="category" data-category="Party"><span>●</span> Party</button><button class="category" data-category="Board"><span>◆</span> Board</button><button class="category" data-category="Trivia"><span>?</span> Trivia</button>
     </section>
-
     <section class="games-section" id="games">
-      <div class="section-heading">
-        <div><span class="section-number">01</span><h2>Choose your game</h2></div>
-        <label class="search-box">
-          <span>⌕</span>
-          <input id="searchInput" type="search" placeholder="Search games" autocomplete="off">
-        </label>
-      </div>
+      <div class="section-heading"><div><span class="section-number">01</span><h2>Choose your game</h2></div><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games" autocomplete="off"></label></div>
       <div class="game-grid" id="gameGrid"></div>
     </section>
   </main>
-
-  <footer>
-    <a class="brand footer-brand" href="index.html"><span class="brand-box">A24</span><span class="brand-name">ARENA<span>24</span></span></a>
-    <p>© 2026 Arena24 · Solo Arcade</p>
-  </footer>
-
+  <footer><a class="brand footer-brand" href="index.html" aria-label="Arena24.info home"><span class="brand-box">A24</span><span class="brand-name">ARENA24<span>.INFO</span></span></a><p>© 2026 Arena24.info · Solo Arcade</p></footer>
   <script src="script.js"></script>
 </body>
 </html>
