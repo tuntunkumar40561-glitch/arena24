@@ -1,0 +1,14 @@
+{
+  "name": "Arena24 Games",
+  "short_name": "Arena24",
+  "description": "Free arcade, racing and action games.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090b12",
+  "theme_color": "#090b12",
+  "icons": [
+    { "src": "assets/app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
