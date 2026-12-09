@@ -1,26 +1,16 @@
-# Arena24
+# Arena24 — Solo Arcade
 
-A bilingual Hindi + English **single-player arcade**. Every game is for one person; there is no multiplayer matchmaking or online opponent requirement.
+A professional, responsive bilingual-style solo arcade website.
 
-## Play
+## Games
 
-- [Neon Rush](games/racing.html) — solo racing
-- [Carrom Clash](games/carrom.html) — solo practice
-- [UNO Royale](games/uno.html) — solo practice
-- Other game cards open a solo score challenge.
+- 34 game cards across Racing, Board, Party, Action and Trivia
+- 3 playable game pages: Neon Rush, Carrom Clash and UNO Royale
+- Every other card opens a browser-based solo challenge
+- Search, category filters, surprise play and local best scores
 
-## Features
+## Deployment
 
-- 30 game listings across Action, Racing, Party, Board and Trivia
-- Search and category filters
-- Hindi / English homepage toggle
-- Responsive mobile and desktop layout
-- Local best scores saved in your browser
+The `main` branch is designed for GitHub Pages with `/ (root)` as the source.
 
-## Run locally
-
-```bash
-python3 -m http.server 8080
-```
-
-Open `http://localhost:8080`.
+Open `https://tuntunkumar40561-glitch.github.io/arena24/` after deployment finishes.
