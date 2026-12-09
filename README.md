@@ -1,22 +1,21 @@
 # Arena24
 
-Arena24 is a bilingual Hindi + English multiplayer arcade website.
+A bilingual Hindi + English **single-player arcade**. Every game is for one person; there is no multiplayer matchmaking or online opponent requirement.
 
-## Playable demos
+## Play
 
-- [Neon Rush](games/racing.html) — keyboard/arrow or touch racing
-- [Carrom Clash](games/carrom.html) — drag the striker and pocket coins
-- [UNO Royale](games/uno.html) — interactive card hand demo
+- [Neon Rush](games/racing.html) — solo racing
+- [Carrom Clash](games/carrom.html) — solo practice
+- [UNO Royale](games/uno.html) — solo practice
+- Other game cards open a solo score challenge.
 
 ## Features
 
-- 30+ game listings
-- Action, Racing, Party, Board and Trivia categories
+- 30 game listings across Action, Racing, Party, Board and Trivia
 - Search and category filters
-- Hindi / English language toggle
+- Hindi / English homepage toggle
 - Responsive mobile and desktop layout
-- Multiplayer lobby demo
-- Top players section
+- Local best scores saved in your browser
 
 ## Run locally
 
@@ -24,4 +23,4 @@ Arena24 is a bilingual Hindi + English multiplayer arcade website.
 python3 -m http.server 8080
 ```
 
-Visit `http://localhost:8080`.
+Open `http://localhost:8080`.
