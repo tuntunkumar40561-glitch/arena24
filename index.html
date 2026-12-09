@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080a12">
+  <title>Arena24 — Play Together</title>
+  <meta name="description" content="Arena24 multiplayer arcade: racing, fighting, party, board and action games.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Arena24 home">
+      <span class="brand-mark">A24</span>
+      <span>ARENA<span class="brand-accent">24</span></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="active" href="#games" data-i18n="navGames">Games</a>
+      <a href="#modes" data-i18n="navModes">Modes</a>
+      <a href="#leaderboard" data-i18n="navLeaders">Leaders</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="languageToggle" aria-label="Switch language">EN</button>
+      <button class="avatar" aria-label="Profile">VK</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span><b>24/7</b> <span data-i18n="liveArena">Live Arena</span></div>
+        <h1 data-i18n="heroTitle">ENTER THE<br><em>ARENA.</em></h1>
+        <p data-i18n="heroText">Instant multiplayer games. Real-time competition. One more round, always.</p>
+        <div class="hero-actions">
+          <button class="primary-button" id="quickPlay"><span data-i18n="quickPlay">Quick Play</span><b>↗</b></button>
+          <button class="secondary-button" id="createRoom"><span data-i18n="createRoom">Create Room</span></button>
+        </div>
+        <div class="live-strip">
+          <div class="live-dots"><i></i><i></i><i></i></div>
+          <strong id="onlineCount">12,847</strong><span data-i18n="playersOnline">players online</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Featured racing game">
+        <div class="rings ring-one"></div><div class="rings ring-two"></div>
+        <div class="speed-card">
+          <div class="game-badge">FEATURED / 01</div>
+          <div class="speed-track"><div class="road-line"></div></div>
+          <div class="car"><div class="car-glass"></div><div class="car-light"></div></div>
+          <div class="speed-label"><span>NEON</span><strong>RUSH</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mode-bar" id="modes">
+      <button class="mode active" data-category="All"><i>✦</i><span data-i18n="allGames">All Games</span></button>
+      <button class="mode" data-category="Action"><i>⚡</i><span data-i18n="action">Action</span></button>
+      <button class="mode" data-category="Racing"><i>◉</i><span data-i18n="racing">Racing</span></button>
+      <button class="mode" data-category="Party"><i>●</i><span data-i18n="party">Party</span></button>
+      <button class="mode" data-category="Board"><i>◆</i><span data-i18n="board">Board</span></button>
+      <button class="mode" data-category="Trivia"><i>?</i><span data-i18n="trivia">Trivia</span></button>
+    </section>
+
+    <section class="games-section" id="games">
+      <div class="section-heading">
+        <div><span class="section-index">01</span><h2 data-i18n="chooseGame">Choose your game</h2></div>
+        <div class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search games" data-i18n-placeholder="searchGames"></div>
+      </div>
+      <div class="game-grid" id="gameGrid"></div>
+    </section>
+
+    <section class="leaderboard" id="leaderboard">
+      <div class="section-heading"><div><span class="section-index">02</span><h2 data-i18n="topPlayers">Top Players</h2></div></div>
+      <div class="leader-list">
+        <div class="leader"><b>01</b><span class="leader-avatar lime">RX</span><strong>Rex_99</strong><em>₹24,820</em></div>
+        <div class="leader"><b>02</b><span class="leader-avatar pink">MA</span><strong>Maya Plays</strong><em>₹21,450</em></div>
+        <div class="leader"><b>03</b><span class="leader-avatar blue">AK</span><strong>AK47</strong><em>₹19,730</em></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">A24</span><span>ARENA<span class="brand-accent">24</span></span></a><p>© 2026 Arena24</p></footer>
+
+  <div class="modal" id="gameModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" id="modalClose">×</button>
+      <span class="modal-kicker" data-i18n="matchLobby">Match Lobby</span>
+      <h3 id="modalTitle">Quick Match</h3>
+      <p id="modalText">Finding worthy opponents...</p>
+      <div class="match-status"><span class="scan"></span><strong id="matchCount">1/4</strong></div>
+      <button class="primary-button modal-action" id="modalAction"><span data-i18n="cancel">Cancel</span></button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
