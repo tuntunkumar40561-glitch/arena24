@@ -1,1 +1,1 @@
-// All Arena24 games have been removed.
+// Arena24 game archive
