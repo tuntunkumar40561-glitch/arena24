@@ -1,1 +1,1 @@
-// Arena24 game archive
+// Arena24 — live browser games
